@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+*.db
+data/
+!data/.gitkeep
+.env
+*.log
+.out/
+cache_dir/
+.qdrant_storage/
+foundry_project/out/
+foundry_project/cache/
+foundry_project/lib/
